@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Acerca de{% endblock %}
+
+{% block background %}{% load static %}{% static 'core/img/about-bg.jpg' %}{% endblock %}
+
+{% block headers %}
+<h1>Acerca de</h1>
+<span class="subheading">Biografía</span>
+{% endblock %}
+
+{% block content %}
+<div class="row"> 
+    <div class="col-lg-3 col-md-4 offset-lg-1">
+        <img class="img-fluid avatar" src="{% static 'core/img/avatar.jpg' %}" alt="">
+    </div>
+    <div class="col-lg-7 col-md-8">
+        <h2 class="section-heading">Xavier Martínez Hernández</h2>   
+        <p>Nací en Calpulalpan Tlaxcala, Estudiante de Ingenieria en Tecnologias de la Informacion e Innovación Digital.</p>
+        <p>Me gusta escuchar musica del genero de Hardstyle, mi DJ favorito es Headhunterz, me gusta jugar futbol desde que tenia 10 años.</p>
+    </div>
+</div>
+{% endblock %}
